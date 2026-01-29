@@ -32,3 +32,7 @@ function renderStockTicker(stockData) {
     // Update previousPrice for the next interval
     previousPrice = price;
 }
+    // Update price color based on direction
+    /*
+    stockDisplayPrice.style.color = price > previousPrice ? 'green' : price < previousPrice ? 'red' : 'grey';
+    */      
